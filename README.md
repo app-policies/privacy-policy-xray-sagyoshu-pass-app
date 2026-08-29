@@ -1,6 +1,6 @@
 # エックス線作業主任者Pass プライバシーポリシー
 
-最終更新日: 2026年7月6日
+最終更新日: 2026年8月29日
 
 エックス線作業主任者Pass（以下「本アプリ」）は、エックス線作業主任者免許試験の学習を目的とした非公式アプリです。本アプリは、公益財団法人 安全衛生技術試験協会、厚生労働省、労働局、その他の公的機関が提供、公認、監修、提携するアプリではありません。
 
@@ -33,6 +33,8 @@ Firebase Analyticsでは、以下のようなイベントおよび集計用パ�
 - `session_completed`: 学習モード、分野、回答数、正解数、正答率帯
 - `premium_status_changed`: Premiumまたは無料の状態変化
 
+Firebase Analyticsでは、アプリインスタンス識別子、端末の種類、OS、アプリのバージョン、利用地域など、利用状況の集計に必要な情報が処理される場合があります。Android版とiOS版のいずれでも、氏名やメールアドレスなどを独自のユーザーIDとしてFirebase Analyticsへ設定しません。
+
 Firebase Analyticsへ送信しない情報は以下のとおりです。
 
 - 問題本文
@@ -52,28 +54,34 @@ Firebase Analyticsへ送信しない情報は以下のとおりです。
 - Firebase App ID
 - 出題文や解説を復元できる情報
 
-本アプリのFirebase Analyticsは、iOSで広告ID（IDFA）を利用しない構成（withoutAdIdSupport）で導入しています。このバージョンでは、Firebase AnalyticsのためにApp Tracking Transparencyの許可要求は行いません。
+本アプリのFirebase Analyticsは、iOSで広告ID（IDFA）を利用しない構成（withoutAdIdSupport）で導入しています。iOS版では、Firebase AnalyticsのためにApp Tracking Transparencyの許可要求は行いません。Android版における広告識別子の取り扱いは、以下のGoogle AdMobの項目をご確認ください。
 
 Firebaseのプライバシー情報: https://firebase.google.com/support/privacy  
 Googleのプライバシーポリシー: https://policies.google.com/privacy
 
 ### Google AdMob（広告配信）
 
-本アプリは、無料ユーザー向けにバナー広告およびインタースティシャル広告を表示するため、Google AdMobを利用します。Rewarded広告はこのバージョンでは利用しません。
+本アプリは、無料ユーザー向けにバナー広告、インタースティシャル広告およびRewarded広告を表示するため、Google AdMobを利用します。Rewarded広告は、利用者がアプリ内のボタンから任意に選択して視聴し、視聴完了後に学習できる問題を追加する目的で使用します。
 
-Google AdMobでは、広告配信、広告効果測定、不正防止などのため、端末情報、広告識別子、IPアドレス、アプリの使用状況などが利用される場合があります。これらの情報の取り扱いは、Googleのポリシーに従います。
+Google AdMobでは、広告配信、広告効果測定、不正防止などのため、端末情報、広告識別子、IPアドレス、アプリの使用状況、広告の表示・操作・視聴完了に関する情報などが利用される場合があります。これらの情報の取り扱いは、Googleのポリシーに従います。
 
 Googleのプライバシーポリシー: https://policies.google.com/privacy
 
 ### RevenueCat（課金管理）
 
-本アプリは、非消耗型のアプリ内課金によるPremium購入状態の確認、復元、管理のため、RevenueCatを利用します。RevenueCatでは、購入状態の管理に必要な匿名識別子や購入履歴が処理される場合があります。
+本アプリは、App StoreまたはGoogle Playで提供する非消耗型・買い切り型のアプリ内課金によるPremium購入状態の確認、復元、管理のため、RevenueCatを利用します。RevenueCatでは、購入状態の管理に必要な匿名識別子、ストア、商品、購入状態、購入履歴などが処理される場合があります。氏名、住所、メールアドレスをRevenueCatの利用者情報として独自に登録しません。
 
 RevenueCatのプライバシーポリシー: https://www.revenuecat.com/privacy
 
 ### Appleが提供する情報
 
 アプリ内課金、App Store、クラッシュログ、診断情報などは、Appleが提供するプラットフォーム機能を通じて取り扱われる場合があります。これらの情報の取り扱いは、Appleのポリシーに従います。
+
+### Google Playが提供する情報
+
+Android版のアプリ内課金、Google Play、クラッシュログ、ANR、端末情報、診断情報などは、Googleが提供するプラットフォーム機能を通じて取り扱われる場合があります。本アプリは、Google Play Billingを通じて買い切りPremiumを提供します。購入処理、支払い情報、購入履歴の取り扱いはGoogle Playの仕組みとポリシーに従い、本アプリがクレジットカード番号などの支払い情報を直接取得または保存することはありません。
+
+Google Playのプライバシー情報: https://policies.google.com/privacy
 
 ## 2. 利用目的
 
@@ -112,7 +120,7 @@ RevenueCatのプライバシーポリシー: https://www.revenuecat.com/privacy
 
 ## 5. 第三者提供
 
-本アプリは、法令に基づく場合を除き、利用者の情報を第三者に販売しません。Firebase Analytics、Google AdMob、RevenueCat、Appleが提供するApp Storeおよびアプリ内課金の仕組みにおける情報の取り扱いは、それぞれの事業者のポリシーに従います。
+本アプリは、法令に基づく場合を除き、利用者の情報を第三者に販売しません。Firebase Analytics、Google AdMob、RevenueCat、Appleが提供するApp Store、Googleが提供するGoogle Playおよびアプリ内課金の仕組みにおける情報の取り扱いは、それぞれの事業者のポリシーに従います。
 
 ## 6. 情報の保管と削除
 
@@ -120,7 +128,7 @@ RevenueCatのプライバシーポリシー: https://www.revenuecat.com/privacy
 
 レビュー依頼の表示制御履歴や購入状態の復元に関する情報は、過度な表示や購入状態の不整合を避けるため、学習データリセットとは別に取り扱われる場合があります。
 
-アプリをアンインストールすると、端末内に保存されたローカルデータは削除されます。ただし、App Storeの購入履歴やRevenueCatが購入状態の管理に必要な情報は、それぞれの事業者のポリシーに従って取り扱われます。
+アプリをアンインストールすると、端末内に保存されたローカルデータは削除されます。ただし、App StoreまたはGoogle Playの購入履歴やRevenueCatが購入状態の管理に必要な情報は、それぞれの事業者のポリシーに従って取り扱われます。ストアの購入履歴は、本アプリ内の学習データリセットでは削除されません。
 
 ## 7. 非公式性および学習範囲
 
